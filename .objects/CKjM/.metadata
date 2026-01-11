@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge: UIP_1",
+  "Type": "App",
+  "Id": "CKjMt9BAEUCjkyRUCqoQoA",
+  "Reference": "HgilYdHmf0iA9rnkdgykJw/CKjMt9BAEUCjkyRUCqoQoA",
+  "Created": "2026-01-10T12:07:07.7397779Z",
+  "Updated": "2026-01-10T12:07:07.7397779Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

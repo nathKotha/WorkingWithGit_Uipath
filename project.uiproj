@@ -1,0 +1,6 @@
+{
+  "Name": "UILibrary",
+  "ProjectType": "Library",
+  "Description": "Blank Library",
+  "MainFile": "NewActivity.xaml"
+}

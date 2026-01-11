@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FUTuaWKQ4E6-dYu_9Yaasw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" DesignTimeRectangle="17, 189, 2244, 1249" DesignTimeScaleFactor="1.5" FullSelectorArgument="&lt;wnd aaname='Automation Developer Associate Training (v2024.10) Course | UiPa*' cls='Chrome_RenderWidgetHostHWND' title='Chrome Legacy Window' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Automation Developer Associate Training (v2024.10) Course | UiPa*' cls='Chrome_RenderWidgetHostHWND' title='Chrome Legacy Window' fuzzylevel:aaname='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='Chrome Legacy Window' /&gt;" Guid="47513e7d-90cf-4b54-a05c-2361d54d4e8c" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='UIP_1' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="85d97c702c1a232b17b353b71ea9b848.png" xmlns="">0783xHIt9-EiUA8YG4czsUg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

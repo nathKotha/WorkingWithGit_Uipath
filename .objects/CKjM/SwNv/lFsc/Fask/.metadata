@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chrome Legacy Window",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "FasklUT6AkWJGdqcrcQofg",
+  "Reference": "HgilYdHmf0iA9rnkdgykJw/FasklUT6AkWJGdqcrcQofg",
+  "ParentRef": "HgilYdHmf0iA9rnkdgykJw/lFscOGH-_0-szBB8uRigxg",
+  "Created": "2026-01-10T12:07:14.2245867Z",
+  "Updated": "2026-01-10T12:07:14.2245867Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
